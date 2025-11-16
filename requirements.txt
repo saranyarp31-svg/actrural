@@ -1,0 +1,5 @@
+streamlit
+gtts
+deep-translator
+requests
+pandas
